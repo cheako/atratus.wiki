@@ -38,7 +38,7 @@ works in a similar way to
 </ul>
 
 <p>To try it out, download the
-   <a href="../../releases/download/v0.12/atratus-v0.12-install.exe">Atratus v0.12 Windows installer</a>,
+   <a href="../releases/download/v0.12/atratus-v0.12-install.exe">Atratus v0.12 Windows installer</a>,
    extract to your desktop and run one of the batch files (e.g. vitetris.bat)
    under the <b>atratus-v0.12</b> folder.  64-bit Windows is now supported.</p>
 

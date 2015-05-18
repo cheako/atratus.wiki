@@ -56,7 +56,7 @@ works in a similar way to
 <h2>Where's the code?</h2>
 
 <p>Releases are made monthly around the middle of the month, and are announced on the
-   <a href="http://atratus.org/mailman/listinfo/atratus-devel">mailing list</a> and
+   <a href="http://web.archive.org/web/20141216195738/http://atratus.org/mailman/listinfo/atratus-devel">mailing list</a> and
    <a href="https://freecode.com/projects/atratus">Freecode</a>.</p>
 
 <table class="version">
@@ -65,60 +65,60 @@ works in a similar way to
       <th>Source</th>
       <th>Windows Binary</th>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-August/000012.html">22 Aug 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-August/000012.html">22 Aug 2013</a></td>
       <td>0.12</td>
-      <td><a href="atratus-0.12.tar.gz">atratus-0.12.tar.gz</a></td>
-      <td><a href="atratus-v0.12-install.exe">atratus-v0.12-install.exe</a></td>
+      <td>On github atratus-0.12.tar.gz</td>
+      <td>On github atratus-v0.12-install.exe</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-July/000009.html">19 July 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-July/000009.html">19 July 2013</a></td>
       <td>0.11</td>
-      <td><a href="atratus-0.11.tar.gz">atratus-0.11.tar.gz</a></td>
-      <td><a href="atratus-v0.11-install.exe">atratus-v0.11-install.exe</a></td>
+      <td>Not available atratus-0.11.tar.gz</td>
+      <td>On github atratus-v0.11-install.exe</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-June/000008.html">16 Jun 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-June/000008.html">16 Jun 2013</a></td>
       <td>0.10</td>
-      <td><a href="atratus-0.10.tar.gz">atratus-0.10.tar.gz</a></td>
-      <td><a href="atratus-v0.10-install.exe">atratus-v0.10-install.exe</a></td>
+      <td>On github atratus-0.10.tar.gz</td>
+      <td>On github atratus-v0.10-install.exe</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-May/000007.html">16 May 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-May/000007.html">16 May 2013</a></td>
       <td>0.9</td>
-      <td><a href="atratus-0.9.tar.gz">atratus-0.9.tar.gz</a></td>
-      <td><a href="atratus-v0.9-install.exe">atratus-v0.9-install.exe</a></td>
+      <td>On github atratus-0.9.tar.gz</td>
+      <td>On github atratus-v0.9-install.exe</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-April/000006.html">18 Apr 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-April/000006.html">18 Apr 2013</a></td>
       <td>0.8</td>
-      <td><a href="atratus-0.8.tar.gz">atratus-0.8.tar.gz</a></td>
-      <td><a href="atratus-v0.8-install.exe">atratus-v0.8-install.exe</a></td>
+      <td>On github atratus-0.8.tar.gz</td>
+      <td>On github atratus-v0.8-install.exe</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-March/000003.html">14 Mar 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-March/000003.html">14 Mar 2013</a></td>
       <td>0.7</td>
-      <td><a href="atratus-0.7.tar.gz">atratus-0.7.tar.gz</a></td>
-      <td><a href="atratus-0.7-bin.zip">atratus-0.7-bin.zip</a></td>
+      <td>On github atratus-0.7.tar.gz</td>
+      <td>On github atratus-0.7-bin.zip</td>
 </tr>
- <tr> <td><a href="http://atratus.org/pipermail/atratus-devel/2013-February/000001.html">12 Feb 2013</a></td>
+ <tr> <td><a href="http://web.archive.org/web/20141216195738/http://atratus.org/pipermail/atratus-devel/2013-February/000001.html">12 Feb 2013</a></td>
       <td>0.6</td>
-      <td><a href="atratus-0.6.tar.gz">atratus-0.6.tar.gz</a></td>
-      <td><a href="atratus-0.6-bin.zip">atratus-0.6-bin.zip</a></td>
+      <td>On github atratus-0.6.tar.gz</td>
+      <td>On github atratus-0.6-bin.zip</td>
 </tr>
  <tr> <td>18 Jan 2013</td>
       <td>0.5</td>
-      <td><a href="atratus-0.5.tar.gz">atratus-0.5.tar.gz</a></td>
+      <td>On github atratus-0.5.tar.gz</td>
 </tr>
  <tr> <td>14 Dec 2012</td>
       <td>0.4</td>
-      <td><a href="atratus-0.4.tar.gz">atratus-0.4.tar.gz</a></td>
+      <td>On github atratus-0.4.tar.gz</td>
 </tr>
  <tr> <td>18 Nov 2012</td>
       <td>0.3</td>
-      <td><a href="atratus-0.3.tar.gz">atratus-0.3.tar.gz</a></td>
+      <td>On github atratus-0.3.tar.gz</td>
 </tr>
  <tr> <td>16 Oct 2012</td>
       <td>0.2</td>
-      <td><a href="atratus-0.2.tar.gz">atratus-0.2.tar.gz</a></td>
+      <td>On github atratus-0.2.tar.gz</td>
 </tr>
  <tr> <td>15 Aug 2012</td>
       <td>0.1</td>
-      <td><a href="atratus-0.1.tar.gz">atratus-0.1.tar.gz</a></td>
+      <td>On github atratus-0.1.tar.gz</td>
 </tr>
 </tbody></table>
 

@@ -123,12 +123,12 @@ works in a similar way to
 </tbody></table>
 
 <p>Source code is also available via git at <a href="git://atratus.org/git/atratus">git://atratus.org/git/atratus</a>
-   and browsable via <a href="http://atratus.org/git">gitweb</a>.</p>
+   and browsable via github OR here is a link to the old <a href="http://atratus.org/git">gitweb</a> and <a href="http://web.archive.org/web/20141216195738/http://atratus.org/git">web.archive</a>.</p>
 
 <p>Source code for the binary package (busybox, vitetris and robotfindskitten)
-   is available <a href="http://atratus.org/source">here</a>.  The build script is available
+   is available <a href="http://web.archive.org/web/20141216195738/http://atratus.org/source">here</a>.  The build script is available
    as a separate
-   <a href="http://atratus.org/git/?p=atratus-dist.git;a=summary">git</a>
+   <a href="http://web.archive.org/web/20141216195738/http://atratus.org/git/?p=atratus-dist.git;a=summary">git</a>
    repository.</p>
 
 <p>Atratus source code is licenced under the <a href="http://www.gnu.org/licenses/lgpl-2.1.html">LGPL v2</a></p>
@@ -214,7 +214,7 @@ on Windows with various features and limitations:</p>
 
 <h2>Mailing list</h2>
 
-<p><a href="http://atratus.org/mailman/listinfo/atratus-devel">atratus-devel</a> - patches, feedback and other discussion about the atratus project</p>
+<p><a href="http://web.archive.org/web/20141216195738/http://atratus.org/mailman/listinfo/atratus-devel">atratus-devel</a> - patches, feedback and other discussion about the atratus project</p>
 
 <p>For issues with the website/mailing list, please <a href="mailto:mike@atratus.org" onclick="window.open('https://mail.google.com/mail/?view=cm&amp;tf=1&amp;to=mike@atratus.org&amp;cc=&amp;bcc=&amp;su=&amp;body=','_blank');return false;">mail me</a> directly.</p>
 
